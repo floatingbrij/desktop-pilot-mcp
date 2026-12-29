@@ -5,7 +5,7 @@
 <h1 align="center">WinApp MCP</h1>
 
 <p align="center">
-  <a href="https://brijesharun.com/winappmcp"><strong>Website</strong></a> · <a href="https://github.com/floatingbrij/desktop-pilot-mcp"><strong>GitHub</strong></a> · <a href="https://www.npmjs.com/package/winapp-mcp"><strong>npm</strong></a> · <a href="https://marketplace.visualstudio.com/items?itemName=BrijesharunG.winapp-mcp"><strong>VS Code Marketplace</strong></a>
+  <a href="https://floatingbrij.com/winappmcp"><strong>Website</strong></a> · <a href="https://github.com/floatingbrij/desktop-pilot-mcp"><strong>GitHub</strong></a> · <a href="https://www.npmjs.com/package/winapp-mcp"><strong>npm</strong></a> · <a href="https://marketplace.visualstudio.com/items?itemName=BrijesharunG.winapp-mcp"><strong>VS Code Marketplace</strong></a>
 </p>
 
 <p align="center">
@@ -610,7 +610,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ---
 
 <p align="center">
-  <strong>Built entirely with <a href="https://github.com/features/copilot">GitHub Copilot</a> by <a href="https://brijesharun.com">Brijesharun G</a> — for AI-powered Windows app testing.</strong>
+  <strong>Built entirely with <a href="https://github.com/features/copilot">GitHub Copilot</a> by <a href="https://floatingbrij.com">Brijesharun G</a> — for AI-powered Windows app testing.</strong>
   <br>
   If this helps your workflow, <a href="https://github.com/floatingbrij/desktop-pilot-mcp">give it a ⭐</a>
 </p>
